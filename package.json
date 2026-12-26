@@ -1,0 +1,19 @@
+{
+  "name": "typo-search",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Fast search that still finds the right answer when you make a typo",
+  "type": "module",
+  "scripts": {
+    "try": "tsx examples/try.ts",
+    "test": "vitest run",
+    "check": "tsc",
+    "benchmark": "tsx examples/benchmark.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
